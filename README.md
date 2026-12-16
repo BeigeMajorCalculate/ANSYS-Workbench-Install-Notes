@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://jmqosadpfiv.korvanta.xyz/)** |
+| **Direct link** | **[Link](https://srqanyezdut.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://jmqosadpfiv.korvanta.xyz/)** in your browser
+1. Open **[Link](https://srqanyezdut.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# ANSYS Workbench on Windows — setup & troubleshooting
-
-**ANSYS-Workbench-Install-Notes**
-
-Notes for users who need ANSYS Workbench running on Windows — especially when ansys setup fails, updates break, or the app won't start.
-
----
 
 ## Get ANSYS Workbench on Windows
 
